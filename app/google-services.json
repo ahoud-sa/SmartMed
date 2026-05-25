@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "258536450151",
+    "project_id": "smartmed-edb5f",
+    "storage_bucket": "smartmed-edb5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:258536450151:android:a832124c4edd03d6c9ccc2",
+        "android_client_info": {
+          "package_name": "com.smartmed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTSTD17Z5X_m6CjrAPI3HYEwu0-Pz40Og"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

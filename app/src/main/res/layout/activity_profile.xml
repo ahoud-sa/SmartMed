@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F5F5F5"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="الملف الشخصي"
+        android:fontFamily="@font/cairo_bold"
+        android:textSize="24sp"
+        android:layout_marginBottom="40dp"
+        android:textColor="#333333"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:hint="الاسم الجديد"
+        app:boxStrokeColor="#2196F3">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etNewName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/cairo" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/btnUpdateName"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="تحديث الاسم"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/cairo_bold"
+        app:cornerRadius="12dp"
+        android:backgroundTint="#4CAF50"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD"
+        android:layout_marginVertical="32dp"/>
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="تسجيل الخروج"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:textColor="#F44336"
+        app:strokeColor="#F44336"
+        android:fontFamily="@font/cairo_bold"
+        app:cornerRadius="12dp"/>
+
+</LinearLayout>
